@@ -1,5 +1,4 @@
-# Smart V2V Link Selection (Utility-Driven ML-Based Adaptive Link Selection for Weather-Aware Hybrid VLC-RF
-Vehicular Platooning)
+# Smart V2V Link Selection (Utility-Driven ML-Based Adaptive Link Selection for Weather-Aware Hybrid VLC-RF Vehicular Platooning)
 ### Intelligent RF-VLC Hybrid Communication Framework for Autonomous Vehicles using Machine Learning & Utility Optimization
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue)
